@@ -1,0 +1,9 @@
+[meta]
+name = "Random Map Ladder"
+author = "maferick"
+category = "Game Modes"
+version = "0.1.0"
+
+[script]
+dependencies = [ "NadeoServices" ]
+timeout = 0
